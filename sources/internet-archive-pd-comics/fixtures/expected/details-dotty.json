@@ -1,0 +1,55 @@
+{
+  "manga": {
+    "title": "Dotty",
+    "url": "https://archive.org/details/comic-ace-dotty-35?series=dotty",
+    "coverUrl": "https://archive.org/services/img/comic-ace-dotty-35",
+    "description": "Dotty (1948). 6 issues.\n\nDigitised by the Internet Archive (archive.org). Golden Age US comic believed to be in the public domain; each title is on a fixed, reviewed list.",
+    "author": "",
+    "artist": "",
+    "status": "Completed",
+    "genres": [
+      "Golden Age",
+      "Humor",
+      "Teen"
+    ],
+    "lastUpdate": "-694310400000"
+  },
+  "chapters": [
+    {
+      "name": "Dotty #40",
+      "url": "https://archive.org/details/comic-ace-dotty-40",
+      "number": 40,
+      "uploadDate": "-662688000000"
+    },
+    {
+      "name": "Dotty #39",
+      "url": "https://archive.org/details/comic-ace-dotty-39",
+      "number": 39,
+      "uploadDate": "-662688000000"
+    },
+    {
+      "name": "Dotty #38",
+      "url": "https://archive.org/details/comic-ace-dotty-38",
+      "number": 38,
+      "uploadDate": "-662688000000"
+    },
+    {
+      "name": "Dotty #37",
+      "url": "https://archive.org/details/comic-ace-dotty-37",
+      "number": 37,
+      "uploadDate": "-694310400000"
+    },
+    {
+      "name": "Dotty #36",
+      "url": "https://archive.org/details/comic-ace-dotty-36",
+      "number": 36,
+      "uploadDate": "-694310400000"
+    },
+    {
+      "name": "Dotty #35",
+      "url": "https://archive.org/details/comic-ace-dotty-35",
+      "number": 35,
+      "uploadDate": "-694310400000"
+    }
+  ]
+}

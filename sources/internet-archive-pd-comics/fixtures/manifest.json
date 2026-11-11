@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://iiif.archive.org/iiif/3/AtomicAttack05195301Ctc/manifest.json",
+    "method": "GET",
+    "response": "http-7df6ad93caa7.json",
+    "status": 200
+  },
+  {
+    "url": "https://iiif.archive.org/iiif/3/comic-ace-dotty-35/manifest.json",
+    "method": "GET",
+    "response": "http-f03e6ab134b0.json",
+    "status": 200
+  },
+  {
+    "url": "https://iiif.archive.org/iiif/3/ace-ernie-024/manifest.json",
+    "method": "GET",
+    "response": "http-1abf480d1541.json",
+    "status": 200
+  },
+  {
+    "url": "https://iiif.archive.org/iiif/3/andy-comics-21/manifest.json",
+    "method": "GET",
+    "response": "http-cb16603e6932.json",
+    "status": 200
+  },
+  {
+    "url": "https://iiif.archive.org/iiif/3/four-tenners-01/manifest.json",
+    "method": "GET",
+    "response": "http-0e5b520ac134.json",
+    "status": 200
+  },
+  {
+    "url": "https://iiif.archive.org/iiif/3/sure-fire-comics-01/manifest.json",
+    "method": "GET",
+    "response": "http-aeb7eef24e3a.json",
+    "status": 200
+  },
+  {
+    "url": "https://iiif.archive.org/iiif/3/science-comics-01/manifest.json",
+    "method": "GET",
+    "response": "http-21719f71f3c2.json",
+    "status": 200
+  },
+  {
+    "url": "https://iiif.archive.org/iiif/3/vicky-1948-12/manifest.json",
+    "method": "GET",
+    "response": "http-64ce3a8075ee.json",
+    "status": 200
+  },
+  {
+    "url": "https://iiif.archive.org/iiif/3/daredevilcomics01c2clevgleason1941julytitanfan/manifest.json",
+    "method": "GET",
+    "response": "http-df66cb16528b.json",
+    "status": 200
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "name": "popular-page-1",
+    "function": "getPopularManga",
+    "args": [
+      1
+    ]
+  },
+  {
+    "name": "popular-page-2",
+    "function": "getPopularManga",
+    "args": [
+      2
+    ]
+  },
+  {
+    "name": "latest-page-1",
+    "function": "getLatestManga",
+    "args": [
+      1
+    ]
+  },
+  {
+    "name": "search-atomic",
+    "function": "searchManga",
+    "args": [
+      "atomic",
+      1
+    ]
+  },
+  {
+    "name": "search-genre-humor",
+    "function": "searchManga",
+    "args": [
+      "humor",
+      1
+    ]
+  },
+  {
+    "name": "search-no-match",
+    "function": "searchManga",
+    "args": [
+      "solo leveling",
+      1
+    ]
+  },
+  {
+    "name": "details-dotty",
+    "function": "getMangaDetails",
+    "args": [
+      "https://archive.org/details/comic-ace-dotty-35?series=dotty"
+    ]
+  },
+  {
+    "name": "chapters-atomic-war",
+    "function": "getChapterList",
+    "args": [
+      "https://archive.org/details/AtomicAttack05195301Ctc?series=atomic-war"
+    ]
+  },
+  {
+    "name": "pages-atomic-war-1",
+    "function": "getPageList",
+    "args": [
+      "https://archive.org/details/AtomicAttack05195301Ctc"
+    ]
+  },
+  {
+    "name": "pages-dotty-35",
+    "function": "getPageList",
+    "args": [
+      "https://archive.org/details/comic-ace-dotty-35"
+    ]
+  },
+  {
+    "name": "pages-ernie-24",
+    "function": "getPageList",
+    "args": [
+      "https://archive.org/details/ace-ernie-024"
+    ]
+  },
+  {
+    "name": "pages-andy-21",
+    "function": "getPageList",
+    "args": [
+      "https://archive.org/details/andy-comics-21"
+    ]
+  },
+  {
+    "name": "pages-four-tenners-1",
+    "function": "getPageList",
+    "args": [
+      "https://archive.org/details/four-tenners-01"
+    ]
+  },
+  {
+    "name": "pages-sure-fire-1",
+    "function": "getPageList",
+    "args": [
+      "https://archive.org/details/sure-fire-comics-01"
+    ]
+  },
+  {
+    "name": "pages-science-1",
+    "function": "getPageList",
+    "args": [
+      "https://archive.org/details/science-comics-01"
+    ]
+  },
+  {
+    "name": "pages-vicky-1948-12",
+    "function": "getPageList",
+    "args": [
+      "https://archive.org/details/vicky-1948-12"
+    ]
+  },
+  {
+    "name": "pages-daredevil-1",
+    "function": "getPageList",
+    "args": [
+      "https://archive.org/details/daredevilcomics01c2clevgleason1941julytitanfan"
+    ]
+  }
+]

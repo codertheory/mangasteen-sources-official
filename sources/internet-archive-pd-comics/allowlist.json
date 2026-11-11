@@ -1,0 +1,357 @@
+{
+  "_comment": "DRAFT. Lucas must verify every entry (especially the public-domain basis) before this source ships. verified:false means no renewal search has been done. Keep in sync with ALLOWLIST in main.js (npm test checks this).",
+  "renewalSearch": "https://exhibits.stanford.edu/copyrightrenewals",
+  "entries": [
+    {
+      "identifier": "AtomicAttack05195301Ctc",
+      "series": "Atomic War!",
+      "title": "Atomic War! #1",
+      "issue": 1,
+      "year": 1952,
+      "date": "1952-11",
+      "publisher": "Junior Books, Inc. (Ace Magazines)",
+      "basis": "IA item metadata carries the Public Domain Mark 1.0 (licenseurl http://creativecommons.org/publicdomain/mark/1.0/). That is the uploader's assertion, not a renewal search; a copyright-renewal search has NOT been done.",
+      "basisUrl": "https://archive.org/metadata/AtomicAttack05195301Ctc",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Sci-Fi",
+        "War"
+      ]
+    },
+    {
+      "identifier": "AtomicWar002195212",
+      "series": "Atomic War!",
+      "title": "Atomic War! #2",
+      "issue": 2,
+      "year": 1952,
+      "date": "1952-12",
+      "publisher": "Junior Books, Inc. (Ace Magazines)",
+      "basis": "IA item metadata carries the Public Domain Mark 1.0 (licenseurl http://creativecommons.org/publicdomain/mark/1.0/). That is the uploader's assertion, not a renewal search; a copyright-renewal search has NOT been done.",
+      "basisUrl": "https://archive.org/metadata/AtomicWar002195212",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Sci-Fi",
+        "War"
+      ]
+    },
+    {
+      "identifier": "AtomicWar003195302",
+      "series": "Atomic War!",
+      "title": "Atomic War! #3",
+      "issue": 3,
+      "year": 1953,
+      "date": "1953-02",
+      "publisher": "Junior Books, Inc. (Ace Magazines)",
+      "basis": "IA item metadata carries the Public Domain Mark 1.0 (licenseurl http://creativecommons.org/publicdomain/mark/1.0/). That is the uploader's assertion, not a renewal search; a copyright-renewal search has NOT been done.",
+      "basisUrl": "https://archive.org/metadata/AtomicWar003195302",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Sci-Fi",
+        "War"
+      ]
+    },
+    {
+      "identifier": "AtomicWar004195304",
+      "series": "Atomic War!",
+      "title": "Atomic War! #4",
+      "issue": 4,
+      "year": 1953,
+      "date": "1953-04",
+      "publisher": "Junior Books, Inc. (Ace Magazines)",
+      "basis": "IA item metadata carries the Public Domain Mark 1.0 (licenseurl http://creativecommons.org/publicdomain/mark/1.0/). That is the uploader's assertion, not a renewal search; a copyright-renewal search has NOT been done.",
+      "basisUrl": "https://archive.org/metadata/AtomicWar004195304",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Sci-Fi",
+        "War"
+      ]
+    },
+    {
+      "identifier": "comic-ace-dotty-35",
+      "series": "Dotty",
+      "title": "Dotty #35",
+      "issue": 35,
+      "year": 1948,
+      "date": "1948",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1948, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/comic-ace-dotty-35",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "comic-ace-dotty-36",
+      "series": "Dotty",
+      "title": "Dotty #36",
+      "issue": 36,
+      "year": 1948,
+      "date": "1948",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1948, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/comic-ace-dotty-36",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "comic-ace-dotty-37",
+      "series": "Dotty",
+      "title": "Dotty #37",
+      "issue": 37,
+      "year": 1948,
+      "date": "1948",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1948, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/comic-ace-dotty-37",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "comic-ace-dotty-38",
+      "series": "Dotty",
+      "title": "Dotty #38",
+      "issue": 38,
+      "year": 1949,
+      "date": "1949",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1949, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/comic-ace-dotty-38",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "comic-ace-dotty-39",
+      "series": "Dotty",
+      "title": "Dotty #39",
+      "issue": 39,
+      "year": 1949,
+      "date": "1949",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1949, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/comic-ace-dotty-39",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "comic-ace-dotty-40",
+      "series": "Dotty",
+      "title": "Dotty #40",
+      "issue": 40,
+      "year": 1949,
+      "date": "1949",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1949, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/comic-ace-dotty-40",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "ace-ernie-024",
+      "series": "Ernie",
+      "title": "Ernie #24",
+      "issue": 24,
+      "year": 1949,
+      "date": "1949",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1949, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/ace-ernie-024",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "ace-ernie-025",
+      "series": "Ernie",
+      "title": "Ernie #25",
+      "issue": 25,
+      "year": 1949,
+      "date": "1949-03",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1949-03, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/ace-ernie-025",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "andy-comics-21",
+      "series": "Andy Comics",
+      "title": "Andy Comics #21",
+      "issue": 21,
+      "year": 1948,
+      "date": "1948-08",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1948-08, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/andy-comics-21",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor"
+      ]
+    },
+    {
+      "identifier": "four-tenners-01",
+      "series": "Four Tenners",
+      "title": "Four Tenners #1",
+      "issue": 1,
+      "year": 1948,
+      "date": "1948",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1948, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/four-tenners-01",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor"
+      ]
+    },
+    {
+      "identifier": "sure-fire-comics-01",
+      "series": "Sure Fire Comics",
+      "title": "Sure Fire Comics #1",
+      "issue": 1,
+      "year": 1940,
+      "date": "1940",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1940, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/sure-fire-comics-01",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Adventure"
+      ]
+    },
+    {
+      "identifier": "sure-fire-comics-02",
+      "series": "Sure Fire Comics",
+      "title": "Sure Fire Comics #2",
+      "issue": 2,
+      "year": 1940,
+      "date": "1940",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1940, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/sure-fire-comics-02",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Adventure"
+      ]
+    },
+    {
+      "identifier": "sure-fire-comics-03",
+      "series": "Sure Fire Comics",
+      "title": "Sure Fire Comics #3",
+      "issue": 3,
+      "year": 1940,
+      "date": "1940",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1940, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/sure-fire-comics-03",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Adventure"
+      ]
+    },
+    {
+      "identifier": "science-comics-01",
+      "series": "Science Comics",
+      "title": "Science Comics #1",
+      "issue": 1,
+      "year": 1946,
+      "date": "1946-01",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1946-01, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/science-comics-01",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "identifier": "vicky-1948-12",
+      "series": "Vicky",
+      "title": "Vicky, December 1948",
+      "issue": null,
+      "year": 1948,
+      "date": "1948-12",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1948-12, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/vicky-1948-12",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "vicky-1949-02",
+      "series": "Vicky",
+      "title": "Vicky, February 1949",
+      "issue": null,
+      "year": 1949,
+      "date": "1949-02",
+      "publisher": "Ace Magazines",
+      "basis": "Candidate only: Ace Magazines comic (A. A. Wyn), 1949-02, published with a copyright notice; no renewal search done yet, so the not-renewed basis is UNVERIFIED. IA item carries no licence mark.",
+      "basisUrl": "https://archive.org/details/vicky-1949-02",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Humor",
+        "Teen"
+      ]
+    },
+    {
+      "identifier": "daredevilcomics01c2clevgleason1941julytitanfan",
+      "series": "Daredevil Comics",
+      "title": "Daredevil Comics #1",
+      "issue": 1,
+      "year": 1941,
+      "date": "1941-07",
+      "publisher": "Lev Gleason Publications",
+      "basis": "IA item metadata carries the Public Domain Mark 1.0 (licenseurl http://creativecommons.org/publicdomain/mark/1.0/). That is the uploader's assertion, not a renewal search; a copyright-renewal search has NOT been done. Publisher Lev Gleason Publications ceased in 1956.",
+      "basisUrl": "https://archive.org/metadata/daredevilcomics01c2clevgleason1941julytitanfan",
+      "verified": false,
+      "genres": [
+        "Golden Age",
+        "Superhero",
+        "War"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Internet Archive: Public-Domain Comics (DRAFT)",
+  "version": "0.1.0",
+  "lang": "en",
+  "iconUrl": "https://archive.org/images/glogo.png",
+  "icon": "icon.png",
+  "apiVersion": 1,
+  "hostAllowlist": [
+    "iiif.archive.org"
+  ],
+  "capabilities": [],
+  "nsfw": false,
+  "maxRequestsPerSecond": 1,
+  "cachePolicy": {
+    "getPopularManga": 3600,
+    "getLatestManga": 3600,
+    "searchManga": 3600,
+    "getMangaDetails": 3600,
+    "getChapterList": 3600
+  }
+}
