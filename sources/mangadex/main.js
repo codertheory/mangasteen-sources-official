@@ -15,9 +15,11 @@
  * but tagged "Adult" (and `suggestive` tagged "Suggestive") so the app's Spicy Filter can hide it.
  *
  * Note: licensed titles on MangaDex only carry *external* chapters (links to the official
- * publisher). Those are skipped, so such titles show an empty chapter list. When a title has no
- * English chapters at all, the chapter list falls back to every language, each chapter name
- * tagged with its language code (for example " [es]").
+ * publisher). Those are skipped, so a title with only external chapters shows an empty list. When a
+ * title has no English chapters at all, the chapter list falls back to the single other language
+ * with the most chapters (ties: ja-ro, es-la, pt-br, fr, then alphabetical), each chapter name
+ * tagged with its language code (for example " [es]"). One language only, so chapter numbers
+ * stay unique for the reader's next/previous.
  */
 
 // ---------------------------------------------------------------------------
@@ -314,10 +316,10 @@ globalThis.searchManga = async function searchManga(query, page, options) {
  * their pages.
  * @param {string} mangaId
  * @param {string | null} language translatedLanguage filter, or null for every language
- * @returns {Promise<SourceChapter[]>}
+ * @returns {Promise<Array<{ lang: string, chapter: SourceChapter }>>}
  */
 async function walkFeed(mangaId, language) {
-    /** @type {SourceChapter[]} */
+    /** @type {Array<{ lang: string, chapter: SourceChapter }>} */
     const chapters = [];
     for (let pageIndex = 0; pageIndex < MAX_CHAPTER_PAGES; pageIndex++) {
         const offset = pageIndex * CHAPTER_PAGE_SIZE;
@@ -338,7 +340,7 @@ async function walkFeed(mangaId, language) {
         for (const c of data) {
             const a = c.attributes || {};
             if (a.externalUrl) continue;
-            chapters.push(toChapter(c));
+            chapters.push({ lang: a.translatedLanguage || '', chapter: toChapter(c) });
         }
         const total = json && typeof json.total === 'number' ? json.total : 0;
         if (data.length === 0 || offset + data.length >= total) break;
@@ -346,30 +348,62 @@ async function walkFeed(mangaId, language) {
     return chapters;
 }
 
+const FALLBACK_PREFERENCE = ['ja-ro', 'es-la', 'pt-br', 'fr'];
+
 /**
- * English chapters first; only when there are none, a second walk in every language so
+ * Keeps one language only: the one with the most chapters, ties broken by FALLBACK_PREFERENCE
+ * and then alphabetically.
+ * @param {Array<{ lang: string, chapter: SourceChapter }>} entries
+ * @returns {SourceChapter[]}
+ */
+function bestLanguage(entries) {
+    /** @type {Record<string, number>} */
+    const counts = {};
+    for (const e of entries) counts[e.lang] = (counts[e.lang] || 0) + 1;
+    /** @param {string} l */
+    const rank = l => {
+        const i = FALLBACK_PREFERENCE.indexOf(l);
+        return i < 0 ? FALLBACK_PREFERENCE.length : i;
+    };
+    const langs = Object.keys(counts).sort((x, y) =>
+        counts[y] - counts[x] || rank(x) - rank(y) || (x < y ? -1 : x > y ? 1 : 0));
+    const best = langs[0];
+    return entries.filter(e => e.lang === best).map(e => e.chapter);
+}
+
+/**
+ * Every-language walk, reduced to one language so chapter numbers do not repeat.
+ * @param {string} mangaId
+ * @returns {Promise<SourceChapter[]>}
+ */
+async function fallbackChapters(mangaId) {
+    return bestLanguage(await walkFeed(mangaId, null));
+}
+
+/**
+ * English chapters first; only when there are none, the single-language fallback so
  * untranslated titles do not show an empty list.
  * @param {string} mangaId
  * @returns {Promise<SourceChapter[]>}
  */
 async function fetchChapters(mangaId) {
-    const english = await walkFeed(mangaId, LANG);
-    if (english.length > 0) return english;
-    return walkFeed(mangaId, null);
+    const english = (await walkFeed(mangaId, LANG)).map(e => e.chapter);
+    return english.length > 0 ? english : fallbackChapters(mangaId);
 }
 
 /** @param {string} url */
 globalThis.getMangaDetails = async function getMangaDetails(url) {
     const id = idFromUrl(url);
-    const [json, chapters] = await Promise.all([
+    const [json, english] = await Promise.all([
         apiGet('/manga/' + id, [
             ['includes[]', 'cover_art'],
             ['includes[]', 'author'],
             ['includes[]', 'artist'],
         ]),
-        fetchChapters(id),
+        walkFeed(id, LANG),
     ]);
     if (!json || !json.data) return null;
+    const chapters = english.length > 0 ? english.map(e => e.chapter) : await fallbackChapters(id);
     return { manga: toManga(json.data, 512), chapters: chapters };
 };
 
