@@ -36,9 +36,9 @@
     "status": 200
   },
   {
-    "url": "https://api.mangadex.org/at-home/server/3c652754-fbf7-4465-be54-f61e50eadc5a",
+    "url": "https://api.mangadex.org/at-home/server/3c652754-fbf7-4465-be54-f61e50eadc5a?forcePort443=true",
     "method": "GET",
-    "response": "http-f8b9a5859837.json",
+    "response": "http-9b4b3f21816c.json",
     "status": 200
   },
   {
@@ -51,6 +51,30 @@
     "url": "https://api.mangadex.org/manga/32d76d19-8a05-4db0-9fc2-e0b0648fe9d0/feed?limit=500&offset=0&translatedLanguage%5B%5D=en&order%5Bvolume%5D=desc&order%5Bchapter%5D=desc&includes%5B%5D=scanlation_group&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica",
     "method": "GET",
     "response": "http-692a9acc9d4d.json",
+    "status": 200
+  },
+  {
+    "url": "https://api.mangadex.org/manga/32d76d19-8a05-4db0-9fc2-e0b0648fe9d0/feed?limit=500&offset=0&order%5Bvolume%5D=desc&order%5Bchapter%5D=desc&includes%5B%5D=scanlation_group&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica",
+    "method": "GET",
+    "response": "http-1a2bded48838.json",
+    "status": 200
+  },
+  {
+    "url": "https://api.mangadex.org/manga/a21eab2d-781d-40b2-a666-7b2d72551927?includes%5B%5D=cover_art&includes%5B%5D=author&includes%5B%5D=artist",
+    "method": "GET",
+    "response": "http-8d4c86da584d.json",
+    "status": 200
+  },
+  {
+    "url": "https://api.mangadex.org/manga/a21eab2d-781d-40b2-a666-7b2d72551927/feed?limit=500&offset=0&translatedLanguage%5B%5D=en&order%5Bvolume%5D=desc&order%5Bchapter%5D=desc&includes%5B%5D=scanlation_group&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica",
+    "method": "GET",
+    "response": "http-afd3ffe492c4.json",
+    "status": 200
+  },
+  {
+    "url": "https://api.mangadex.org/manga/a21eab2d-781d-40b2-a666-7b2d72551927/feed?limit=500&offset=0&order%5Bvolume%5D=desc&order%5Bchapter%5D=desc&includes%5B%5D=scanlation_group&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica",
+    "method": "GET",
+    "response": "http-ef76fa88d80c.json",
     "status": 200
   }
 ]

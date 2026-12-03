@@ -4,8 +4,8 @@
     {
       "path": "sources/mangadex",
       "name": "MangaDex",
-      "version": "1.0.2",
-      "hash": "sha256-b7763cc866077553e1eb4a9d69159aaffac503918e3f1c9d49cf9b97a8e69c16",
+      "version": "1.0.3",
+      "hash": "sha256-de671b09dfa0b87ff027da41ccab657975cd3470746f75af82f3348787919013",
       "files": [
         "extension.json",
         "host-globals.d.ts",
@@ -15,11 +15,11 @@
         "tsconfig.json"
       ],
       "fileHashes": {
-        "extension.json": "189d467d64928d975d7a47373a676a9ff3db359a311f5e5266b892d360815286",
+        "extension.json": "f98fa794f42e017dc6649d66adc064bf3e79af9b89a4a2c55ee7f172b6b018c2",
         "host-globals.d.ts": "52713f841b0fc896c8ece504abe699f1bddc471c3589de8372fe6aa15458d05e",
         "icon.png": "f1b6671a004b58704cca4cad107dc1d79413e31812f7f116815e49a31dc2db13",
-        "main.js": "a14669c3af65dd8da809e515b80d3e290711546e4bc681f2c39128f1a5785ff1",
-        "main.js.sig": "d3eb66a14396e10522e197b361facc9d88a8d675ddffe36094894cfb1e057c8d",
+        "main.js": "9519135dc6228e51e04b9e8773908b7b949ae3e8813e402ede5d75ae3d1e1a67",
+        "main.js.sig": "421cc2151cb9a76c98d1e1fbc646e0844cd57fecb58a35d52fedd26452f25bca",
         "tsconfig.json": "29274c8cc5e7c5b64428758b36031ccedd034de6f594681db5829abb9ebfb0b5"
       }
     },
